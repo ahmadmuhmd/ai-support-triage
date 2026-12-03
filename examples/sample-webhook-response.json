@@ -1,0 +1,34 @@
+{
+  "ticketId": "T-1001",
+  "category": "outage",
+  "team": "engineering",
+  "priority": "P1",
+  "sentiment": "negative",
+  "language": "en",
+  "summary": "Enterprise customer reports app.acme.com returning 502 for all 40 users since 09:40 UTC.",
+  "intent": "help",
+  "keyDetails": {
+    "order_or_invoice_id": "",
+    "account_id": "",
+    "product_area": "Dashboard",
+    "error_message": "502 Bad Gateway"
+  },
+  "tags": [
+    "502",
+    "dashboard"
+  ],
+  "slaDueAt": "2026-12-03T14:48:14.696Z",
+  "needsHuman": false,
+  "reviewReasons": [],
+  "churnRisk": false,
+  "vip": false,
+  "duplicateOf": null,
+  "confidence": 0.95,
+  "suggestedReply": "Hi Dana,\n\nThanks for flagging this so quickly. Our engineering team is investigating the 502 errors on app.acme.com right now, and I will update you here as soon as we know more.\n\nAcme Support",
+  "source": "ai",
+  "actions": {
+    "slack": true,
+    "escalated": true,
+    "autoReply": false
+  }
+}

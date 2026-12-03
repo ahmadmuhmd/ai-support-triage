@@ -1,0 +1,64 @@
+{
+  "text": "🔴 P1 · outage → Engineering: URGENT: dashboard is down for all our users",
+  "blocks": [
+    {
+      "type": "header",
+      "text": {
+        "type": "plain_text",
+        "text": "🔴 P1 · outage → Engineering",
+        "emoji": true
+      }
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "mrkdwn",
+        "text": "*<https://acme.zendesk.com/agent/tickets/1001|URGENT: dashboard is down for all our users>*\nEnterprise customer reports app.acme.com returning 502 for all 40 users since 09:40 UTC."
+      }
+    },
+    {
+      "type": "section",
+      "fields": [
+        {
+          "type": "mrkdwn",
+          "text": "*Customer*\nDana Ruiz\nops@bigcustomer.com · Enterprise"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*Respond by*\n<!date^1796309294^{date_short_pretty} {time}|2026-12-03T14:48:14.696Z> (15 min)"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*Sentiment*\n🙁 negative · en"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*Ticket*\nT-1001 · manual"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "mrkdwn",
+        "text": "*product area:* Dashboard   *error message:* 502 Bad Gateway"
+      }
+    },
+    {
+      "type": "context",
+      "elements": [
+        {
+          "type": "mrkdwn",
+          "text": "Why P1: Whole customer team blocked by 502 errors on the main app"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "mrkdwn",
+        "text": "*Suggested reply*\n>Hi Dana,\n>\n>Thanks for flagging this so quickly. Our engineering team is investigating the 502 errors on app.acme.com right now, and I will update you here as soon as we know more.\n>\n>Acme Support"
+      }
+    }
+  ]
+}

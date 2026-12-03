@@ -1,0 +1,13 @@
+{
+  "name": "ai-support-triage",
+  "version": "1.0.0",
+  "description": "n8n workflow that classifies, prioritises and routes support tickets with AI, with SLA timers, Slack alerts and draft replies.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build-workflow.js",
+    "test": "npm run build && node --test tests/workflow.test.js"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["n8n", "support", "triage", "helpdesk", "openai", "llm", "automation", "zendesk"]
+}
